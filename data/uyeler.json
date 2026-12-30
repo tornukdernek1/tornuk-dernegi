@@ -1,6 +1,6 @@
 {
   "associationName": "Törnük Derneği",
-  "updatedAt": "2026-12-30T07:58:24.000Z",
+  "updatedAt": "2026-12-30T08:00:27.145Z",
   "monthlyFee": 1000,
   "currency": "TRY",
   "members": [
@@ -4013,13 +4013,13 @@
       ]
     },
     {
-      "idHash": "5350c98bb8382044687974777d0b4afb3cb1636518d0e0d91c1ebb13ffba2178",
-      "tc": "",
+      "idHash": "0134a78a03f5cac08e1d4b7e894f63d798bfa4b9edc6e9457aec7d2ad041ec51",
+      "tc": "26320803824",
       "displayName": "Kenan Yayla",
       "debtAmount": 0,
       "debtMonths": [],
       "lastPayment": "2026-01-01",
-      "notes": "TC girilmedi — aidat sorgusu için TC eklenmeli",
+      "notes": "",
       "yearHistory": [
         {
           "year": 2026,
